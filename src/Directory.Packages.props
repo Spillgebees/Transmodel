@@ -13,7 +13,7 @@
     <PackageVersion Include="System.CommandLine" Version="3.0.0" />
 
     <!-- Test dependencies -->
-    <PackageVersion Include="TUnit" Version="1.90.3" />
+    <PackageVersion Include="TUnit" Version="1.90.5" />
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
   </ItemGroup>
 </Project>
